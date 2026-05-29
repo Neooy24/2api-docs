@@ -18,6 +18,9 @@ hero:
     - theme: alt
       text: 模型广场
       link: https://2api.cloud/pricing
+    - theme: alt
+      text: 📢 售后服务
+      link: https://personal-c85.pages.dev/
 
 features:
   - icon: 🚀
